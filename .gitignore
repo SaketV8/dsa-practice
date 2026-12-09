@@ -1,0 +1,14 @@
+# Ignore everything by default...
+*
+
+# ...but keep directories so git can look inside them
+!*/
+
+# ...and keep any file that has an extension (.cpp, .h, .txt, .json, .gitignore, ...)
+!*.*
+
+# Compiled binaries that do have an extension
+*.out
+*.exe
+*.o
+*.obj
