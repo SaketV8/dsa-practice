@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 2,
+	"metadata": {
+		"contentUpdatedAt": 1796892928143,
+		"isLocked": false
+	},
+	"snapshot": {
+		"tabGroups": [
+			{
+				"viewColumn": 1,
+				"activeTabIndex": 0,
+				"tabs": [
+					{
+						"input": {
+							"type": "unknown"
+						},
+						"isPinned": false,
+						"isPreview": true
+					}
+				]
+			}
+		],
+		"editorLayout": {
+			"orientation": 1,
+			"groups": [
+				{
+					"size": 603.6666666666666
+				}
+			]
+		}
+	}
+}

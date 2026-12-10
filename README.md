@@ -61,6 +61,7 @@ mostly revising the dsa concepts and solving problems & questions :D
        }
    ]
    ```
+5. *(Optional)* Install the [Restore Editors](https://marketplace.visualstudio.com/items?itemName=amodio.restore-editors) extension and restore the saved `cpp-code-editor` layout (stored in `.vscode/layouts/`) to get the same editor setup.
 
 ### Run
 
