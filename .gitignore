@@ -1,14 +1,20 @@
-# Ignore everything by default...
+# compiled binaries (the cpp-run task builds files with no extension)
 *
-
-# ...but keep directories so git can look inside them
 !*/
-
-# ...and keep any file that has an extension (.cpp, .h, .txt, .json, .gitignore, ...)
 !*.*
+!.gitignore
 
-# Compiled binaries that do have an extension
 *.out
 *.exe
 *.o
 *.obj
+
+# build / run files
+compile.log
+input.txt
+output.txt
+
+# os / editor junk
+.DS_Store
+Thumbs.db
+__pycache__/
